@@ -11,11 +11,11 @@
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/FifthFox/scummvm-ps2-plus"><img src="assets/scummvm-ps2plus-logo.png" width="420" alt="ScummVM-PS2+"></a>
+  <a href="https://github.com/FifthFox/scummvm-ps2-plus"><img src="assets/scummvmm-logo.png" width="420" alt="ScummVMM: unofficial ScummVM port for PlayStation 2"></a>
 </p>
 
 <p align="center">
-  <b>ScummVM-PS2+</b>: ScummVM 1.7.0 for the PlayStation 2, rebuilt on the current PS2SDK,<br>
+  <b>ScummVMM</b> (the M is for Modified): ScummVM 1.7.0 for the PlayStation 2, rebuilt on the current PS2SDK,<br>
   with <i>Star Wars: Rebel Assault I &amp; II</i> added, an on-screen keyboard, and pad controls throughout.
 </p>
 
@@ -25,5 +25,5 @@
 </p>
 
 <p align="center"><sub>
-  ScummVM-PS2+ is an unofficial port, not affiliated with or endorsed by the ScummVM Team or Sony Interactive Entertainment.
+  ScummVMM is an unofficial port, developed with the help of Claude Code (Anthropic), and not affiliated with or endorsed by the ScummVM Team or Sony Interactive Entertainment.
 </sub></p>
