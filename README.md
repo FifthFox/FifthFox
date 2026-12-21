@@ -11,7 +11,7 @@
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/FifthFox/scummvm-ps2-plus"><img src="assets/scummvmm-logo.png" width="420" alt="ScummVMM: unofficial ScummVM port for PlayStation 2"></a>
+  <a href="https://github.com/FifthFox/scummvm-ps2-plus"><img src="assets/scummvmm-logo.png" width="600" alt="ScummVMM: unofficial ScummVM port for PlayStation 2"></a>
 </p>
 
 <p align="center">
