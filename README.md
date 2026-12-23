@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/scummvmm-wordmark.png" alt="ScummVMM" height="12"> (the M is for Modified): ScummVM 1.7.0 for the PlayStation 2, rebuilt on the current PS2SDK,<br>
+  <img src="assets/scummvmm-wordmark.png" alt="ScummVMM" height="12"> (M is for Modified): ScummVM 1.7.0 for the PlayStation 2, rebuilt on the current PS2SDK,<br>
   with <i>Star Wars: Rebel Assault I &amp; II</i> added, an on-screen keyboard, and pad controls throughout.
 </p>
 
